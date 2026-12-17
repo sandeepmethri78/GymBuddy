@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Content</title>
+  <link rel="stylesheet" href="css/approval.css">
+</head>
+<body>
+  <header class="hero-header">
+    <h1 class="big-header">Gym Buddy</h1>
+  </header>
+  <div class="square-container">
+    <div class="container">
+      <header class="header">Manage Content</header>
+      <table id="contentTable">
+        <thead>
+          <tr>
+            <th>Plan Name</th>
+            <th>Submitted By</th>
+            <th>Difficulty</th>
+            <th>Approve</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Morning Cardio</td>
+            <td>Trainer Jane</td>
+            <td>Beginner</td>
+            <td><button onclick="approvePlan(this)">Approve</button></td>
+          </tr>
+          <tr>
+            <td>Strength Boost</td>
+            <td>Trainer John</td>
+            <td>Advanced</td>
+            <td><button onclick="approvePlan(this)">Approve</button></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="notification" id="approvalMessage" style="display: none;">
+        Approved by Admin on <span id="osName"></span>!
+      </div>
+    </div>
+  </div>
+  <script src="approval.js"></script>
+</body>
+</html>

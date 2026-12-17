@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Workout Plan</title>
+  <link rel="stylesheet" href="css/workout.css">
+</head>
+<body>
+  <header class="hero-header">
+    <h1 class="big-header">Gym Buddy</h1>
+  </header>
+  <div class="square-container">
+    <div class="container">
+      <form id="createPlanForm">
+        <label for="sessionId">Session ID</label>
+        <input type="text" id="sessionId" placeholder="e.g., S12345" required>
+
+        <label for="planName">Workout Plan Name</label>
+        <input type="text" id="planName" placeholder="e.g., Morning Cardio" required>
+
+        <label for="difficulty">Difficulty Level</label>
+        <select id="difficulty">
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+
+        <label for="steps">Steps</label>
+        <textarea id="steps" placeholder="Step 1: Warm-up for 5 mins" required></textarea>
+
+        <label for="duration">Estimated Duration (minutes)</label>
+        <input type="number" id="duration" placeholder="e.g., 30" required>
+
+        <label for="muscleGroups">Target Muscle Groups</label>
+        <select id="muscleGroups" multiple>
+          <option>Cardio</option>
+          <option>Legs</option>
+          <option>Arms</option>
+          <option>Back</option>
+        </select>
+
+        <button type="submit">Submit Plan</button>
+      </form>
+      <div class="notification" id="createPlanMessage" style="display: none;">
+        Workout Plan Submitted Successfully!
+      </div>
+    </div>
+  </div>
+  <script src="js/workout.js"></script>
+</body>
+</html>
